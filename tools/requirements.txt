@@ -1,0 +1,5 @@
+yfinance>=0.2.36,<1.0
+pandas-ta>=0.3.14b1,<1.0
+matplotlib>=3.8,<4.0
+plotly>=5.18,<6.0
+pyarrow>=14.0

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Output (generated charts, JSON, HTML)
+output/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
+# Claude/MCP session data
+.claude/
+.mcp.json
+.playwright-mcp/
+.pytest_cache/
